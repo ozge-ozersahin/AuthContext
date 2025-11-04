@@ -1,0 +1,15 @@
+form{
+    display: flex;
+    padding: 16px 32px;
+    margin: auto;
+    justify-content: center;
+}
+
+input{
+    display: flex;
+}
+
+button{
+    display: flex;
+    justify-content: space-between;
+}
